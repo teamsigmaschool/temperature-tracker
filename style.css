@@ -1,0 +1,43 @@
+/*Step 2: Styling the Thermometer*/
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #eef7ff;
+  padding: 40px;
+  color: #333;
+}
+
+#thermometer {
+  background-color: #d4ebff;
+  width: 250px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s;
+}
+
+#tempValue {
+  font-size: 3rem;
+  margin: 0;
+}
+
+#status {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: #2fb195;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: #238670;
+}
